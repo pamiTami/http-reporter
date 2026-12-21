@@ -5,3 +5,4 @@ colorama==0.4.5
 humanize==4.17.0
 rich==15.0.0
 packaging==26.4
+Django==2.2.0
